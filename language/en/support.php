@@ -1,0 +1,50 @@
+<?php
+
+return [
+    # Сообщение по умолчанию, если нет ключа с перевода...
+    '_key' => '<b style="color: firebrick">!!! NO LANGUAGE !!!</b>',
+
+    # Ссылки
+    '_technical_support' => 'Technical Support',
+    '_all' => 'All',
+    '_in_progress' => 'In Progress',
+    '_new' => 'New',
+    '_awaiting_response' => 'Awaiting Response',
+    '_archive' => 'Archive',
+    '_support_hours' => 'Support hours: Mon-Fri, 9 AM to 10 PM (UTC)',
+    '_response_time' => 'Response time: up to 12 hours',
+    '_create_ticket' => 'Create Ticket',
+    '_id' => 'ID',
+    '_date' => 'Date',
+    '_category' => 'Category',
+    '_subject' => 'Subject',
+    '_messages' => 'Messages',
+    '_status' => 'Status',
+    '_no_tickets' => 'No tickets',
+    '_show_more' => 'SHOW MORE',
+    '_order_ids' => 'Order ID',
+    '_message' => 'Message',
+    '_add_screenshot' => 'Add Screenshot',
+	'_loading_files' => 'File upload',
+    '_send' => 'Send',
+    '_created' => 'Created',
+    '_updated' => 'Updated',
+    '_screenshots' => 'Screenshots',
+    '_comment' => 'Comment',
+    '_add_comment' => 'Add Comment',
+    '_specify_category' => 'Specify the category',
+    '_specify_order_id' => 'Specify the order ID',
+    '_specify_subject' => 'Specify the subject',
+    '_describe_issue' => 'Describe your issue in detail',
+    '_specify_comment' => 'Specify a comment',
+    '_technical' => 'Technical support',
+    '_payments' => 'Finance department',
+    '_guarantee' => 'Guarantee',
+    '_social' => 'Task exchange (earnings)',
+    '_partnership' => 'Collaboration',
+    '_franchise' => 'Task exchange (earnings)',
+	'_status_new' => 'NEW',
+	'_status_in_progress' => 'IN PROGRESS',
+	'_status_closed' => 'CLOSED'
+
+];

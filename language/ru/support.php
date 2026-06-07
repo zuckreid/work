@@ -1,0 +1,50 @@
+<?php
+
+return [
+    # Сообщение по умолчанию, если нет ключа с перевода...
+    '_key' => '<b style="color: firebrick">!!! УКАЖИТЕ ПЕРЕВОД !!!</b>',
+
+    # Ссылки
+    '_technical_support' => 'Техническая поддержка',
+    '_all' => 'Все',
+    '_in_progress' => 'В работе',
+    '_new' => 'Новые',
+    '_awaiting_response' => 'Ждут ответа',
+    '_archive' => 'Архив',
+    '_support_hours' => 'Время работы поддержки: пн-пт, с 9 до 22 часов',
+    '_response_time' => 'Время ответа: до 12 часов',
+    '_create_ticket' => 'Создать обращение',
+    '_id' => 'ID',
+    '_date' => 'Дата',
+    '_category' => 'Категория',
+    '_subject' => 'Тема',
+    '_messages' => 'Сообщений',
+    '_status' => 'Статус',
+    '_no_tickets' => 'Обращений нет',
+    '_show_more' => 'ПОКАЗАТЬ ЕЩЕ',
+    '_order_ids' => 'ID заказов',
+    '_message' => 'Сообщений',
+    '_add_screenshot' => 'Добавить скриншот',
+	'_loading_files' => 'Загрузить файл',
+    '_send' => 'Отправить',
+    '_created' => 'Создано',
+    '_updated' => 'Обновлено',
+    '_screenshots' => 'Скриншоты',
+    '_comment' => 'Комментарий',
+    '_add_comment' => 'Добавить комментарий',
+    '_specify_category' => 'Укажите категорию',
+    '_specify_order_id' => 'Укажите ID заказов',
+    '_specify_subject' => 'Укажите тему вопроса',
+    '_describe_issue' => 'Опишите подробно вашу проблему',
+    '_specify_comment' => 'Укажите комментарий',
+    '_technical' => 'Техническая поддержка',
+    '_payments' => 'Финансовый отдел',
+    '_guarantee' => 'Гарантия',
+    '_social' => 'Биржа заданий (заработок)',
+    '_partnership' => 'Сотрудничество',
+    '_franchise' => 'Франшиза',
+	'_status_new' => 'НОВЫЙ',
+	'_status_in_progress' => 'В РАБОТЕ',
+	'_status_closed' => 'ЗАКРЫТ'
+
+];

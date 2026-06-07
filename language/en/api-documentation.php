@@ -1,0 +1,46 @@
+<?php
+
+return [
+    # Default message if there is no translation key...
+    '_key' => '<b style="color: firebrick">!!! TRANSLATION REQUIRED !!!</b>',
+
+    # Links
+    '_api_requests_responses' => 'API Requests and Responses',
+    '_http_method' => 'HTTP Method',
+    '_url_api' => 'API URL',
+    '_response_format' => 'Response Format',
+    '_order_creation' => 'Order Creation',
+    '_key' => 'key',
+    '_api_key' => 'Your API key: ',
+    '_action' => 'action',
+    '_create_add' => 'create or add',
+    '_service' => 'service',
+    '_service_id' => 'Service ID, listed in the <a href="https://wi-sy.com/list.php">price list</a>',
+    '_quantity' => 'quantity',
+    '_quantity_description' => 'Amount of promotion',
+    '_link' => 'link',
+    '_link_description' => 'The link to promote',
+    '_posts' => 'posts',
+    '_posts_description' => 'Number of upcoming posts (for auto likes/views)',
+    '_list' => 'list',
+    '_list_description' => 'List of your own comments, delimiter \\r\\n',
+    '_response_example' => 'Response Example',
+    '_order_check' => 'Order Status Check',
+    '_order_id' => 'Order ID',
+    '_bulk_status_check' => 'Bulk Status Check',
+    '_cancel_order' => 'Cancel Order',
+    '_order_refill' => 'Refill (Restoration of drops)',
+    '_balance_check' => 'Balance Check',
+    '_services_list' => 'Services List',
+    '_task_get' => 'Get Task <span class="label label-primary">beta</span>',
+    '_task_check' => 'Check Task Completion <span class="label label-primary">beta</span>',
+    '_category' => 'Category',
+    '_requirements' => 'Executor account requirements:',
+    '_public_profile' => 'PUBLIC PROFILE',
+    '_avatar' => 'AVATAR',
+    '_russian_name' => 'NAME IN RUSSIAN (EXAMPLE: NIKITA OR EVELINA)',
+    '_min_followers' => 'AT LEAST 10 FOLLOWERS',
+    '_min_posts' => 'AT LEAST 6 POSTS',
+    '_natural_content' => 'NATURAL CONTENT',
+    '_living_person' => 'The account must represent a real person. Thematic accounts are prohibited (stores, dogs, cats, etc.). AI-generated faces are prohibited. Additionally, the filled-in profile data must match a real person (correct: "Vladimir Ivanov"; incorrect: "Wallpaper Roll").'
+];

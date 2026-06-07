@@ -1,0 +1,19 @@
+0 */3 * * * php -f /var/www/wi_sy_com_usr/data/www/wi-sy.com/admin/cron_speed.php
+
+0 0 * * * php -f /var/www/wi_sy_com_usr/data/www/wi-sy.com/admin/cronPartnersEarned.php
+
+*/5 * * * * php -f /var/www/wi_sy_com_usr/data/www/wi-sy.com/counter.php #данные на главной странице
+
+* * * * * php -f /var/www/wi_sy_com_usr/data/www/wi-sy.com/cronEveryMinute.php #бан пользователей
+
+* * * * * php -f /var/www/wi_sy_com_usr/data/www/wi-sy.com/bot.php
+
+0 */1 * * * php -f /var/www/wi_sy_com_usr/data/www/wi-sy.com/reloadMistakeCron.php #запуск в работу если заказ с ошибкой
+
+* * * * * php -f /var/www/wi_sy_com_usr/data/www/wi-sy.com/reloadOrdersCron.php #обновление данных о заказе
+
+*/5 * * * * php -f /var/www/wi_sy_com_usr/data/www/wi-sy.com/counter.php #данные на главной странице
+
+Webhook:
+
+https://api.telegram.org/bot7315507010:AAFSBI602BwL-vh6m2U-3-6-P_CaOM5SC2o/setWebhook?url=https://wi-sy.com/bot.php

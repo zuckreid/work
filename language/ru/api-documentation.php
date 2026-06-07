@@ -1,0 +1,46 @@
+<?php
+
+return [
+    # Сообщение по умолчанию, если нет ключа с перевода...
+    '_key' => '<b style="color: firebrick">!!! УКАЖИТЕ ПЕРЕВОД !!!</b>',
+
+    # Ссылки
+	'_api_requests_responses' => 'Запросы и ответы API',
+	'_http_method' => 'HTTP метод',
+	'_url_api' => 'URL API',
+	'_response_format' => 'Формат ответа',
+	'_order_creation' => 'Создание заказа',
+	'_key' => 'key',
+	'_api_key' => 'Ваш API ключ: ',
+	'_action' => 'action',
+	'_create_add' => 'create или add',
+	'_service' => 'service',
+	'_service_id' => 'ID услуги, указан в <a href="https://wi-sy.com/list.php">прайсе</a>',
+	'_quantity' => 'quantity',
+	'_quantity_description' => 'Количество накрутки',
+	'_link' => 'link',
+	'_link_description' => 'Ссылка, куда необходимо сделать накрутку',
+	'_posts' => 'posts',
+	'_posts_description' => 'Количество будущих публикаций (для авто лайков/просмотров)',
+	'_list' => 'list',
+	'_list_description' => 'Список собственных комментариев, разделитель \\r\\n',
+	'_response_example' => 'Пример ответа',
+	'_order_check' => 'Проверка статуса заказа',
+	'_order_id' => 'ID заказа',
+	'_bulk_status_check' => 'Масовая проверка статусов',
+	'_cancel_order' => 'Отмена заказа',
+	'_order_refill' => 'Восстановление отписок (Refill)',
+	'_balance_check' => 'Проверка баланса',
+	'_services_list' => 'Список услуг',
+	'_task_get' => 'Получение задания <span class="label label-primary">beta</span>',
+	'_task_check' => 'Проверка выполнения задания <span class="label label-primary">beta</span>',
+	'_category' => 'Категория',
+	'_requirements' => 'Требования к аккаунтам исполнителей:',
+	'_public_profile' => 'ПУБЛИЧНЫЙ ПРОФИЛЬ',
+	'_avatar' => 'АВАТАР',
+	'_russian_name' => 'ИМЯ НА РУССКОМ ЯЗЫКЕ (ПРИМЕР: НИКИТА ИЛИ ЭВЕЛИНА)',
+	'_min_followers' => 'МИНИМУМ 10 ПОДПИСЧИКОВ',
+	'_min_posts' => 'МИНИМУМ 6 ПОСТОВ',
+	'_natural_content' => 'ЕСТЕСТВЕННОЕ НАПОЛНЕНИЕ',
+	'_living_person' => 'Аккаунт должен представлять "живого" человека, тематические аккаунты запрещены (магазины, собаки, котики и т.д.). Сгенерированные лица запрещены. Кроме того, заполненные поля анкеты должны соответствовать данным "живого" человека (правильно: "Владимир Иванов"; неправильно: "Рулон Обоев").'
+];

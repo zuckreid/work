@@ -1,0 +1,51 @@
+<?php
+
+return [
+    # Сообщение по умолчанию, если нет ключа с перевода...
+    '_key' => '<b style="color: firebrick">!!! NO LANGUAGE !!!</b>',
+
+    # Ссылки
+	'_franchise' => 'Franchise',
+	'_partners_earned' => 'Our partners have earned: ',
+	'_start_earning' => 'START EARNING',
+	'_what_you_get' => 'What do you get by purchasing a WI-SY.COM boost franchise?',
+	'_high_income_business' => 'High-income business',
+	'_high_income_description' => 'Social media boost service is a stable, fast-growing, and profitable business that can become your main source of income. Our partners\' average revenue is from $3,000 in just a month of collaboration.',
+	'_full_automation' => 'Full automation',
+	'_full_automation_description' => 'You don\'t have to worry about the technical part. We administer the servers around the clock and can process up to 500,000 orders per day on each partner\'s site.',
+	'_support_247' => 'Support 24/7',
+	'_support_247_description' => 'We provide you with ongoing support throughout the existence of the franchise. We will give you the necessary advice, and any questions will be resolved immediately. You have nothing to worry about!',
+	'_payment_systems' => 'You can accept money from clients on any payment systems:',
+	'_become_partner' => 'BECOME A PARTNER',
+	'_tariffs' => 'Tariffs',
+	'_days' => 'days',
+	'_hours' => 'hours',
+	'_minutes' => 'minutes',
+	'_seconds' => 'seconds',
+	'_lite' => 'LITE',
+	'_rent_panel' => 'Panel rental (monthly)',
+	'_domain_binding' => 'Domain binding',
+	'_weekly_updates' => 'Weekly updates',
+	'_technical_support' => 'Technical support',
+	'_reseller_status' => 'Reseller status',
+	'_20_payment_systems' => '20 payment systems',
+	'_monthly_payment' => 'Monthly payment',
+	'_up_to_1000_orders' => 'Up to 1000 orders per month',
+	'_buy' => 'BUY',
+	'_full' => 'FULL',
+	'_domain_ru_gift' => 'RU domain as a gift',
+	'_any_suppliers_api' => 'Any suppliers via API',
+	'_personal_manager' => 'Personal manager',
+	'_from_5000_orders' => 'From 5000 orders per month',
+	'_standard' => 'STANDARD',
+	'_up_to_2000_orders' => 'Up to 2000 orders per month',
+	'_tariff' => 'Tariff',
+	'_domain' => 'Domain',
+	'_your_name' => 'Your Name',
+	'_telegram' => 'Telegram',
+	'_email' => 'Email',
+	'_questions' => 'Questions',
+	'_send_request' => 'Send Request',
+    '_application_sent' => 'Your application has been sent!'
+
+];
